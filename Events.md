@@ -1,32 +1,62 @@
 # connect
+Triggered when a player joins the server, before the game is fully loaded, you probably want to use join instead.
 # authenticationOK
+Triggered when a player's keyhash is received when connecting, after connect and before join.
 # quit
+Triggered when a player leaves the game.
 # _disconnect
+Internal event for when a client disconnects, do not use!
 # spawn
+Triggered when a player is spawned.
 # chat
+Triggered on chat messages.
 # explosion
+Triggered when an explosion happens.
 # score
+Triggered when a score related event happens: kill, death, capture, flag capture, etc.
 # death
+Triggered when a player dies.
 # destroyObject
+Triggered when an object is destroyed, like vehicles, player's BFSoldier, etc.
 # input
+Triggered when a player's input state is changed.
 # pickup
+
 # changename
+Triggered when a player changes name.
 # changeteam
+Triggered when a player tries to change team.
 # radio
+Triggered when a player sends a radio message.
 # entervehicle
+Triggered when a player tries to enter a vehicle.
 # exitvehicle
+Triggered when a player tries to exit a vehicle. A seat change is an exitvehicle followed by an entervehicle
 # update
+Triggered on each server tick. TODO: 30tps or 60tps ?
 # console
+Triggered when a line is entered on the server console.
 # votestart
+Triggered when a player tries to start a vote.
 # vote
+Triggered when a player votes yes on an active vote. Voting no can not be detected.
 # voteend
+Triggered when a vote ends, either successfully or unsuccessfully.
 # namechange
-# radio
+Duplicate of namechange? TODO: fix this.
 # spawnrequest
+Triggered when a player selects a spawnpoint.
 # tkaction
+Triggered when a player types ftk or ptk in the console.
 # join
+Triggered when a player joins.
 # suicide
+Triggered when a player types kill in the console or presses the Suicide button on the spawnscreen.
 # inputstate
+Duplicate of input? TODO: fix this
 # controlpoint
+Triggered when a control point changes.
 # damage
+Triggered when an object (BFSoldier, vehicles, etc.) is damaged.
 # gameStatus
+Triggered when the game status changes (PREGAME, PLAYING, PAUSE, ENDGAME, ENDMAP)
