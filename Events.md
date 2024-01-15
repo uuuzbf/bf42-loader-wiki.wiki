@@ -1,7 +1,7 @@
 ## connect
-Triggered when a player joins the server, before the game is fully loaded, you probably want to use join instead.
+Triggered when a player joins the server, before the game is fully loaded, you probably want to use [join] instead.
 ## authenticationOK
-Triggered when a player's keyhash is received when connecting, after connect and before join.
+Triggered when a player's keyhash is received when connecting, after [connect] and before [join].
 ## quit
 Triggered when a player leaves the game.
 ## _disconnect
