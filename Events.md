@@ -1,62 +1,62 @@
-# connect
+## connect
 Triggered when a player joins the server, before the game is fully loaded, you probably want to use join instead.
-# authenticationOK
+## authenticationOK
 Triggered when a player's keyhash is received when connecting, after connect and before join.
-# quit
+## quit
 Triggered when a player leaves the game.
-# _disconnect
+## _disconnect
 Internal event for when a client disconnects, do not use!
-# spawn
+## spawn
 Triggered when a player is spawned.
-# chat
+## chat
 Triggered on chat messages.
-# explosion
+## explosion
 Triggered when an explosion happens.
-# score
+## score
 Triggered when a score related event happens: kill, death, capture, flag capture, etc.
-# death
+## death
 Triggered when a player dies.
-# destroyObject
+## destroyObject
 Triggered when an object is destroyed, like vehicles, player's BFSoldier, etc.
-# input
+## input
 Triggered when a player's input state is changed.
-# pickup
+## pickup
 
-# changename
+## changename
 Triggered when a player changes name.
-# changeteam
+## changeteam
 Triggered when a player tries to change team.
-# radio
+## radio
 Triggered when a player sends a radio message.
-# entervehicle
+## entervehicle
 Triggered when a player tries to enter a vehicle.
-# exitvehicle
+## exitvehicle
 Triggered when a player tries to exit a vehicle. A seat change is an exitvehicle followed by an entervehicle
-# update
+## update
 Triggered on each server tick. TODO: 30tps or 60tps ?
-# console
+## console
 Triggered when a line is entered on the server console.
-# votestart
+## votestart
 Triggered when a player tries to start a vote.
-# vote
+## vote
 Triggered when a player votes yes on an active vote. Voting no can not be detected.
-# voteend
+## voteend
 Triggered when a vote ends, either successfully or unsuccessfully.
-# namechange
+## namechange
 Duplicate of namechange? TODO: fix this.
-# spawnrequest
+## spawnrequest
 Triggered when a player selects a spawnpoint.
-# tkaction
+## tkaction
 Triggered when a player types ftk or ptk in the console.
-# join
+## join
 Triggered when a player joins.
-# suicide
+## suicide
 Triggered when a player types kill in the console or presses the Suicide button on the spawnscreen.
-# inputstate
+## inputstate
 Duplicate of input? TODO: fix this
-# controlpoint
+## controlpoint
 Triggered when a control point changes.
-# damage
+## damage
 Triggered when an object (BFSoldier, vehicles, etc.) is damaged.
-# gameStatus
+## gameStatus
 Triggered when the game status changes (PREGAME, PLAYING, PAUSE, ENDGAME, ENDMAP)
