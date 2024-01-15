@@ -1,11 +1,11 @@
 ## connect
-Triggered when a player joins the server, before the game is fully loaded, you probably want to use [join] instead.
+Triggered when a player joins the server, before the game is fully loaded, you probably want to use [join](#join) instead.
 ## authenticationOK
-Triggered when a player's keyhash is received when connecting, after [connect] and before [join].
+Triggered when a player's keyhash is received when connecting, after [connect](#connect) and before [join](#join).
 ## quit
 Triggered when a player leaves the game.
 ## _disconnect
-Internal event for when a client disconnects, do not use!
+Internal event for when a client disconnects, do not use! Use [quit](#quit) instead.
 ## spawn
 Triggered when a player is spawned.
 ## chat
