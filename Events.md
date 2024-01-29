@@ -42,6 +42,13 @@ Triggered when a player tries to start a vote.
 Triggered when a player votes yes on an active vote. Voting no can not be detected.
 ## voteend
 Triggered when a vote ends, either successfully or unsuccessfully.
+### Parameters
+- `boolean executeaction` If true the vote's default action will be executed (map change, kick, etc)
+- `number votetarget` playerid if a kick vote, maplist id starting from 0 if a map vote.
+- `number num_yes` Number of yes votes.
+- `number num_no` Number of no votes. Always zero, voting no just closes the vote window clientside.
+- `number votesneeded` Number of votes needed to pass the vote.
+- `number action` 2 if the vote suceeded, 1 if it failed.
 ## namechange
 Duplicate of namechange? TODO: fix this.
 ## spawnrequest
