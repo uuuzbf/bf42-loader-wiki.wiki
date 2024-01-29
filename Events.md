@@ -38,6 +38,10 @@ Triggered on each server tick. TODO: 30tps or 60tps ?
 Triggered when a line is entered on the server console.
 ## votestart
 Triggered when a player tries to start a vote.
+### Parameters
+- `number playerid` ID of the player who started the vote.
+- `number votetype` 0: map, 1: kick, 2: teamkick
+- `number votetarget` playerid if kick vote, maplist id if map vote.
 ## vote
 Triggered when a player votes yes on an active vote. Voting no can not be detected.
 ## voteend
