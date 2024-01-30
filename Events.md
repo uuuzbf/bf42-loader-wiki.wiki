@@ -59,8 +59,14 @@ Duplicate of namechange? TODO: fix this.
 Triggered when a player selects a spawnpoint.
 ## tkaction
 Triggered when a player types ftk or ptk in the console.
+### Parameters
+- `number playerid` The player who typed ftk/ptk.
+- `string action` `"forgive"` or `"punish"`
+- `number attackerid` The last player's ID who teamkilled the player.
 ## join
 Triggered when a player joins.
+### Parameters
+- `number playerid` The player who joined.
 ## suicide
 Triggered when a player types kill in the console or presses the Suicide button on the spawnscreen.
 ## inputstate
