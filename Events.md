@@ -69,5 +69,38 @@ Duplicate of input? TODO: fix this
 Triggered when a control point changes.
 ## damage
 Triggered when an object (BFSoldier, vehicles, etc.) is damaged.
+### Parameters
+- `object` The object that is damaged.
+- `number damage` The damage in hitpoints.
+- `number attackerid` Player ID of the attacker, or -1
+- `number attackerteam` Team ID of the attacking player.
+- `number weapon` Template ID of the weapon/vehicle used.
+- `Vec3 pos` Hit position? May be buggy.
+- `number bodypart` Bodypart that is attacked. Some kind of ID for the object's model.
+- `boolean splashdamage` true if the damage is due to an explosion.
+- `boolean playerinflicted` TODO what is exactly this?
+- `boolean canTK` Wether the damage can cause team damage? TODO test it.
+- `string source` Source of the damage
+
+ | Damage source | Description |
+ | ------------- | ----------- |
+ | kickback | Kickback damage for teamwounding |
+ | killplayer | Player killed by the server |
+ | outsidemap2 | Damage when outside map (vehicle?) |
+ | outsidemap1 | Damage when outside map (BFSoldier?) |
+ | bullet | Projectile (bullet, etc) direct hit |
+ | fallground | Fall damage on terrain |
+ | fallwater | Fall damage in water |
+ | collision | Collision between objects (falling on objects?) |
+ | deepwater | Deep water damage, unused? |
+ | water | Vehicle in water / player drowning damage |
+ | upsidedown | Vehicle upside down |
+ | critical | ? |
+ | material99 | Large amount of damage given when someone gets stuck inside a wall |
+ | obstacle | Barbwires, etc. |
+ | submarinetoodeep | Damage when submarine goes too deep |
+ | timetolive | Damage to abandoned vehicles when the server destroys them |
+ | vehicleoutsidemap | Large damage given to unoccupied vehicles outside map? |
+ | aienvironment | TODO what is this? |
 ## gameStatus
 Triggered when the game status changes (PREGAME, PLAYING, PAUSE, ENDGAME, ENDMAP)
