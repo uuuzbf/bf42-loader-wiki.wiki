@@ -84,3 +84,96 @@ Account uuuz groups set to everyone, mapper
 > !setgroups @uuuz +op,runcode
 Account uuuz groups set to everyone, mapper, op, runcode
 ```
+
+
+## ACL commands
+### !reloadacl
+Players in the `op` group can use this command.
+
+Reloads `acl.lua`.
+
+```
+Usage: !reloadacl
+```
+
+# Admin commands
+These commands are provided by the `admin` package.
+
+### Reasons
+When specifying a reason for a command (!kick, !ban, etc) you can specify a text reason or you can use one of the predefined shortcuts. These will be replaced with a proper description.
+
+The current short reasons are:
+- tk
+- tw
+- dis
+- sfv
+- radio
+- chat
+- lang
+- stack
+- base
+
+### !tp
+Players in the `admin` group can use this command.
+
+Teleport players. This command has 4 forms.
+
+When specifying coordinates, you can prefix them with `~` to make them relative to you, or with `!` to make them relative to you including rotation. For example `!tp ~0 ~0 ~5` teleports you 5 units north and `!tp !0 !0 !5` teleports you 5 units forward.
+
+- `!tp <player>` teleports you to a player.
+- `!tp <who> <player>` teleports the first player to the second.
+- `!tp <x> <y> <z>` teleports you to the given coordinates.
+- `!tp <who> <x> <y> <z>` teleports another player to the given coordinates.
+
+### !switch
+Players in the `moderator` group can use this command.
+
+Switch a player to the other team.
+```
+Usage: !switch <player>
+```
+
+### !kick, !k*
+Players in the `moderator` group can use this command.
+
+Kick a player from the server. The reason may be a short reason, see above.
+```
+Usage: !kick <player> [reason]
+```
+This command has the following aliases which specify the reason automatically: !kbase !kstack !ksfv !ktk !kdis !kchat !kradio !ktw !klang
+```
+Usage: !kbase <player>
+```
+
+### !ban, !b*
+Players in the `admin` group can use this command.
+
+Ban a player from the server. Optionally you can specify a duration and/or a reason.
+
+The duration must start with a number, not contain spaces. It is interpreted as seconds by default, however various suffixes can be applied:
+- `200`: 200 seconds
+- `5m`: 5 minutes
+- `1d12h`: 1 day and 12 hours
+- `2w`: 2 weeks
+
+The reason may be a short reason, see above.
+
+```
+Usage: !ban <player> [duration] [reason]
+```
+This command has the following aliases which may specify a reason and a duration:
+- !bbase !bbase15mins !bbase1day !bbase1hour !bbase1week !bbase3days
+- !bchat !bchat15mins !bchat1day !bchat1hour !bchat1week !bchat3days
+- !bdis !bdis15mins !bdis1day !bdis1hour !bdis1week !bdis3days
+- !blang !blang15mins !blang1day !blang1hour !blang1week !blang3days
+- !bradio !bradio15mins !bradio1day !bradio1hour !bradio1week !bradio3days
+- !bsfv !bsfv15mins !bsfv1day !bsfv1hour !bsfv1week !bsfv3days
+- !bstack !bstack15mins !bstack1day !bstack1hour !bstack1week !bstack3days
+- !btk !btk15mins !btk1day !btk1hour !btk1week !btk3days
+- !btw !btw15mins !btw1day !btw1hour !btw1week !btw3days
+
+### !warn, !w*
+Players in the `moderator` group can use this command.
+
+Display warnings in the chat. This command is meant to mainly used trough its aliases (!wbase, etc). Specifying a player is optional, if given, the warning will be addressed to the given player.
+
