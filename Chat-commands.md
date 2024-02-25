@@ -224,6 +224,43 @@ Usage: !changemap <map> [gamemode] [mod]
 ```
 
 ### !runnext
+Players in the `admin` group can use this command.
+
+Change to the next map.
+```
+Usage: !changemap
+```
+
 ### !restart
+Players in the `admin` group can use this command.
+
+Restart the round.
+```
+Usage: !restart
+```
+
 ### !setpassword
+Players in the `admin` group can use this command.
+
+Set the server password. If no parameter is given or it is `none`, the password is removed.
+```
+Usage: !setpassword [password]
+```
+
 ### !restartserver
+Players in the `admin` group can use this command.
+
+Sets the current map as next and restarts the server.
+```
+Usage: !restartserver
+```
+
+### !timer, !timer*mins
+Players in the `moderator` group can use this command.
+
+Change the game timer. 
+```
+Usage: !timer [+]<duration>/off
+```
+
+This command has the following aliases: !timer30mins !timer36mins !timer60mins !timer48mins !timer20mins !timeroff
