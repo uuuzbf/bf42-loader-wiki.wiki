@@ -175,5 +175,55 @@ This command has the following aliases which may specify a reason and a duration
 ### !warn, !w*
 Players in the `moderator` group can use this command.
 
-Display warnings in the chat. This command is meant to mainly used trough its aliases (!wbase, etc). Specifying a player is optional, if given, the warning will be addressed to the given player.
+Display warnings in the chat. This command is meant to mainly used via its aliases (!wbase, etc). Specifying a player is optional, if given, the warning will be addressed to the given player.
+```
+Usage: !warn <shortreason> [player]
+```
+This command has the following aliases: !wradio !wlang !wbase !wstack !wsfv !wtk !wchat !wtw !wdis
 
+### !mute, !unmute
+Players in the `moderator` group can use this command.
+
+Mute and unmute players. Muted players cannot send chat messages. The reason parameter doesn't support shortreasons and currently it is only for adding a reason to the admin command log.
+```
+Usage: !mute <player> [reason]
+Usage: !unmute <player>
+```
+
+### !tag, !untag
+Players in the `moderator` group can use this command.
+
+Tag or untag a player.
+```
+Usage: !tag <player>
+Usage: !untag <player>
+```
+
+### !kill
+Players in the `moderator` group can use this command.
+
+Kill a player.
+```
+Usage: !kill <player>
+```
+
+### !spec [hidden]
+Players in the `moderator` group can use this command.
+
+Spectate any player. If you are alive this command will kill you sliently (no death message). This command is hidden from the chat.
+```
+Usage: !spec <player>
+```
+
+### !changemap
+Players in the `admin` group can use this command.
+
+Change the current map. Gamemode is optional, if not specified CPM_CQ is assumed. Mod name is optional, if not specified the current running mod is used.
+```
+Usage: !changemap <map> [gamemode] [mod]
+```
+
+### !runnext
+### !restart
+### !setpassword
+### !restartserver
